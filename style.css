@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e7f0fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-header {
+  background-color: #007bff;
+  color: white;
+  padding: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: #f8faff;
+}
+
+.chat-message {
+  padding: 0.8rem;
+  border-radius: 10px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.chat-message.user {
+  align-self: flex-end;
+  background-color: #d0eaff;
+}
+
+.chat-message.bot {
+  align-self: flex-start;
+  background-color: #e0f3ff;
+}
+
+.typing-indicator {
+  align-self: flex-start;
+  font-style: italic;
+  color: gray;
+  font-size: 0.9rem;
+}
+
+.symptom-select {
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  background-color: #f4faff;
+}
+
+#symptom-buttons button {
+  margin: 0.3rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #007bff;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#symptom-buttons button:hover {
+  background-color: #e0f0ff;
+}
+
+#symptom-buttons .selected {
+  background-color: #007bff;
+  color: white;
+}
+
+#analyze-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#analyze-btn:hover {
+  background-color: #0056b3;
